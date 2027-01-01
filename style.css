@@ -241,7 +241,7 @@ url("https://images.saymedia-content.com/.image/t_share/MTkyOTkyMzE2OTQ3MDQ3NjQ1
     padding: 10rem 10%;
     background-color: var(--card-bg);
     background:linear-gradient(rgba(15, 23, 42, 0.80), rgba(15, 23, 42, 0.80)),
- url("https://images.saymedia-content.com/.image/t_share/MTkyOTkyMzE2OTQ3MDQ3NjQ1/website-background-templates.png");
+ url("background.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
